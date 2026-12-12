@@ -30,6 +30,16 @@ module Deezer
           ''
         end
 
+        def request_cookies
+          {
+            **super,
+            **credentials.dig(
+              :deezer,
+              :cookies
+            )
+          }
+        end
+
         def response_api_token
           response_data.dig(
             'results',
