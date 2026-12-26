@@ -30,7 +30,7 @@ module AmazonMusic
 
       def request_payload
         {
-          'operationName' => 'ChronologicalAlbumsPage',
+          'operationName' => request_query_name,
           'variables' => {
             'id' => @args[:artist_id],
             'firstLimit' => limit,
@@ -44,12 +44,14 @@ module AmazonMusic
             },
             'persistedQuery' => {
               'version' => 1,
-              'sha256Hash' =>
-                '21accd6e4c2fa6ad0a0323ee60eba50a' \
-                'fa8a22ff8f581e9e4602e87508e3214a'
+              'sha256Hash' => request_query_hash
             }
           }
         }.to_json
+      end
+
+      def request_query_name
+        REQUEST_QUERIES_NAMES_DATA[:artist_albums]
       end
 
       def next_page

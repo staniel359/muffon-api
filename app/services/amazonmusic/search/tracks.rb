@@ -16,7 +16,7 @@ module AmazonMusic
 
       def request_payload
         {
-          'operationName' => 'SpecSearchSeeMorePage',
+          'operationName' => request_query_name,
           'variables' => {
             'searchText' => @args[:query],
             'specType' => 'track',
@@ -34,9 +34,7 @@ module AmazonMusic
             },
             'persistedQuery' => {
               'version' => 1,
-              'sha256Hash' =>
-                'df0336315c5c4419b11bcc3bd16abfc9' \
-                'dd0d2df4422fe3a6a83da7b8520eb316'
+              'sha256Hash' => request_query_hash
             }
           }
         }.to_json

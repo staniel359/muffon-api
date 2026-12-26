@@ -28,10 +28,11 @@ module AmazonMusic
 
       def request_payload
         {
-          'operationName' => 'TrackDetailPage',
+          'operationName' => request_query_name,
           'variables' => {
             'id' => @args[:track_id],
-            'isAuthenticated' => true
+            'isAuthenticated' => true,
+            'includePurchaseOptions' => false
           },
           'extensions' => {
             'clientLibrary' => {
@@ -40,12 +41,14 @@ module AmazonMusic
             },
             'persistedQuery' => {
               'version' => 1,
-              'sha256Hash' =>
-                'aacfac2667c05ef896415c2380cb2e73' \
-                '7b4c5e81e62887228263c1b9b077405f'
+              'sha256Hash' => request_query_hash
             }
           }
         }.to_json
+      end
+
+      def request_query_name
+        REQUEST_QUERIES_NAMES_DATA[:track_info]
       end
     end
   end

@@ -11,6 +11,10 @@ module AmazonMusic
         data
       rescue Faraday::UnauthorizedError
         retry_with_new_cookies
+      rescue Faraday::BadRequestError => e
+        raise e unless request_query_hash_error?(e)
+
+        retry_with_new_request_query_hashes
       end
 
       private

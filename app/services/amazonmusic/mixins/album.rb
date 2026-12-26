@@ -7,7 +7,8 @@ module AmazonMusic
       private
 
       def title
-        raw_album_data['shortTitle']
+        raw_album_data['shortTitle'] ||
+          raw_album_data['title']
       end
 
       def raw_artists

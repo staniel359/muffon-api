@@ -46,12 +46,14 @@ module AmazonMusic
 
       def request_payload
         {
-          'operationName' => 'AlbumDetailPage',
+          'operationName' => request_query_name,
           'variables' => {
             'id' => @args[:album_id],
             'isAuthenticated' => true,
             'includeMerch' => false,
-            'includeAlbumAbout' => false
+            'includeAlbumAbout' => false,
+            'includePreorderMessage' => false,
+            'includePurchaseOptions' => false
           },
           'extensions' => {
             'clientLibrary' => {
@@ -60,12 +62,14 @@ module AmazonMusic
             },
             'persistedQuery' => {
               'version' => 1,
-              'sha256Hash' =>
-                '45c44e542819fda01fef81c79814f2eb' \
-                '98d548fbfed68631ac38bd55afda36de'
+              'sha256Hash' => request_query_hash
             }
           }
         }.to_json
+      end
+
+      def request_query_name
+        REQUEST_QUERIES_NAMES_DATA[:album_info]
       end
 
       def track_data_formatted(
