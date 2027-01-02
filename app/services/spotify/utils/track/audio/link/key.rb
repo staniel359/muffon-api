@@ -21,7 +21,7 @@ module Spotify
             def data
               return test_key if test?
 
-              `python3.12 \
+              `python#{PYTHON_VERSION} \
                 lib/spotify/key_retriever.py \
                 --pssh '#{pssh}' \
                 --token '#{spotify_audio_token}' \

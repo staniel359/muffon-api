@@ -1,5 +1,7 @@
 module Muffon
   class Base < Service
+    PYTHON_VERSION = (Rails.env.production? ? '3.12' : '3.14').freeze
+
     include Muffon::Mixins::Base
     include Muffon::Mixins::Errors
     include Muffon::Mixins::Formatters

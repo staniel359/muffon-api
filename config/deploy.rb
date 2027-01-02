@@ -12,7 +12,8 @@ set :deploy_to, "/root/#{fetch(:application)}"
 append :linked_files,
   'config/credentials/production.json',
   'invalid_requests.csv',
-  'lib/amazonmusic/widevine.wvd'
+  'lib/amazonmusic/widevine.wvd',
+  'lib/soundcloud/widevine.wvd'
 
 append :linked_dirs,
   'log',

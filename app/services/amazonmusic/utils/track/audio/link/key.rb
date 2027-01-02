@@ -21,7 +21,7 @@ module AmazonMusic
             def data
               return test_key if test?
 
-              `python3.12 \
+              `python#{PYTHON_VERSION} \
                 lib/amazonmusic/key_retriever.py \
                 --pssh '#{pssh}' \
                 --token '#{amazonmusic_token}' \

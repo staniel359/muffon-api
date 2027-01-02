@@ -17,6 +17,7 @@ gem 'csv'
 gem 'faraday'
 gem 'faraday-follow_redirects'
 gem 'image_processing'
+gem 'm3u8', require: false
 gem 'mini_magick'
 gem 'nokogiri'
 gem 'pg'

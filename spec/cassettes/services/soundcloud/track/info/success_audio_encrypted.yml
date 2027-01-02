@@ -1,0 +1,206 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://api-v2.soundcloud.com/tracks/275264872?client_id=<SOUNDCLOUD_TEST_CLIENT_ID>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0
+        Safari/537.36
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Content-Type:
+      - application/json; charset=utf-8
+      Content-Length:
+      - '4479'
+      Connection:
+      - keep-alive
+      X-Robots-Tag:
+      - noindex
+      Cache-Control:
+      - private, max-age=0
+      Referrer-Policy:
+      - no-referrer
+      X-Frame-Options:
+      - DENY
+      X-Content-Type-Options:
+      - nosniff
+      Strict-Transport-Security:
+      - max-age=63072000
+      Server:
+      - am/2
+      Date:
+      - Sat, 02 Jan 2027 02:24:48 GMT
+      Vary:
+      - Origin
+      X-Cache:
+      - Miss from cloudfront
+      Via:
+      - 1.1 db5db6a395f9a79271d74c5a22405608.cloudfront.net (CloudFront)
+      X-Amz-Cf-Pop:
+      - GRU3-P2
+      X-Amz-Cf-Id:
+      - DSUCdypKQCsfrgl_XLYDGqZrgd0xh3eZTVa-cNpCFVbEzhcyHOLqmg==
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        eyJhcnR3b3JrX3VybCI6Imh0dHBzOi8vaTEuc25kY2RuLmNvbS9hcnR3b3Jrcy10Ymx2SXJ6RFFMRVotMC1sYXJnZS5qcGciLCJjYXB0aW9uIjpudWxsLCJjb21tZW50YWJsZSI6dHJ1ZSwiY29tbWVudF9jb3VudCI6MTQsImNyZWF0ZWRfYXQiOiIyMDE2LTA3LTI1VDEyOjMzOjM1WiIsImRlc2NyaXB0aW9uIjpudWxsLCJkb3dubG9hZGFibGUiOmZhbHNlLCJkb3dubG9hZF9jb3VudCI6MCwiZHVyYXRpb24iOjE5ODg4OSwiZnVsbF9kdXJhdGlvbiI6MTk4ODQyLCJlbWJlZGRhYmxlX2J5IjoiYWxsIiwiZ2VucmUiOiJBbHRlcm5hdGl2ZSIsImhhc19kb3dubG9hZHNfbGVmdCI6ZmFsc2UsImlkIjoyNzUyNjQ4NzIsImtpbmQiOiJ0cmFjayIsImxhYmVsX25hbWUiOiJDYXB0dXJlZCBUcmFja3MiLCJsYXN0X21vZGlmaWVkIjoiMjAyNi0wOC0zMVQwOTo1NjoxN1oiLCJsaWNlbnNlIjoiYWxsLXJpZ2h0cy1yZXNlcnZlZCIsImxpa2VzX2NvdW50IjoyNTczLCJwZXJtYWxpbmsiOiJjaGluYXRvd24tMSIsInBlcm1hbGlua191cmwiOiJodHRwczovL3NvdW5kY2xvdWQuY29tL3dpbGRub3RoaW5nL2NoaW5hdG93bi0xIiwicGxheWJhY2tfY291bnQiOjQ1NTUzLCJwdWJsaWMiOnRydWUsInB1Ymxpc2hlcl9tZXRhZGF0YSI6eyJpZCI6Mjc1MjY0ODcyLCJ1cm4iOiJzb3VuZGNsb3VkOnRyYWNrczoyNzUyNjQ4NzIiLCJhcnRpc3QiOiJXaWxkIE5vdGhpbmciLCJhbGJ1bV90aXRsZSI6IkdlbWluaSIsImNvbnRhaW5zX211c2ljIjp0cnVlLCJ1cGNfb3JfZWFuIjoiMDg0NDE4NTA2MDk1MCIsImlzcmMiOiJVUzhZQTEwMTAwNzkiLCJleHBsaWNpdCI6ZmFsc2UsInBfbGluZSI6IjIwMTAgQ2FwdHVyZWQgVHJhY2tzIiwicF9saW5lX2Zvcl9kaXNwbGF5Ijoi4oSXIDIwMTAgQ2FwdHVyZWQgVHJhY2tzIiwiY19saW5lIjoiMjAxMCBDYXB0dXJlZCBUcmFja3MiLCJjX2xpbmVfZm9yX2Rpc3BsYXkiOiLCqSAyMDEwIENhcHR1cmVkIFRyYWNrcyIsInJlbGVhc2VfdGl0bGUiOiJDaGluYXRvd24ifSwicHVyY2hhc2VfdGl0bGUiOm51bGwsInB1cmNoYXNlX3VybCI6bnVsbCwicmVsZWFzZV9kYXRlIjoiMjAxMC0wNS0yNVQwMDowMDowMFoiLCJyZXBvc3RzX2NvdW50IjoyMiwic2VjcmV0X3Rva2VuIjpudWxsLCJzaGFyaW5nIjoicHVibGljIiwic3RhdGUiOiJmaW5pc2hlZCIsInN0cmVhbWFibGUiOnRydWUsInRhZ19saXN0IjoiIiwidGl0bGUiOiJDaGluYXRvd24iLCJ1cmkiOiJodHRwczovL2FwaS5zb3VuZGNsb3VkLmNvbS90cmFja3Mvc291bmRjbG91ZCUzQXRyYWNrcyUzQTI3NTI2NDg3MiIsInVybiI6InNvdW5kY2xvdWQ6dHJhY2tzOjI3NTI2NDg3MiIsInVzZXJfaWQiOjM4MjA1NDUsInZpc3VhbHMiOm51bGwsIndhdmVmb3JtX3VybCI6Imh0dHBzOi8vd2F2ZS5zbmRjZG4uY29tL2JWa3dTaDByZDB1TV9tLmpzb24iLCJkaXNwbGF5X2RhdGUiOiIyMDEwLTA1LTI1VDAwOjAwOjAwWiIsIm1lZGlhIjp7InRyYW5zY29kaW5ncyI6W3sidXJsIjoiaHR0cHM6Ly9hcGktdjIuc291bmRjbG91ZC5jb20vbWVkaWEvc291bmRjbG91ZDp0cmFja3M6Mjc1MjY0ODcyL2VjNjUyNjM1LWE4ZTgtNGZiZS05OTM2LTdjMjEyNGVkYjNmOC9zdHJlYW0vY2JjLWVuY3J5cHRlZC1obHMiLCJwcmVzZXQiOiJhYWNfMTYwayIsImR1cmF0aW9uIjoxOTg4ODksInNuaXBwZWQiOmZhbHNlLCJmb3JtYXQiOnsicHJvdG9jb2wiOiJjYmMtZW5jcnlwdGVkLWhscyIsIm1pbWVfdHlwZSI6ImF1ZGlvL21wNDsgY29kZWNzPVwibXA0YS40MC4yXCIifSwicXVhbGl0eSI6InNxIiwiaXNfbGVnYWN5X3RyYW5zY29kaW5nIjpmYWxzZX0seyJ1cmwiOiJodHRwczovL2FwaS12Mi5zb3VuZGNsb3VkLmNvbS9tZWRpYS9zb3VuZGNsb3VkOnRyYWNrczoyNzUyNjQ4NzIvZWM2NTI2MzUtYThlOC00ZmJlLTk5MzYtN2MyMTI0ZWRiM2Y4L3N0cmVhbS9jdHItZW5jcnlwdGVkLWhscyIsInByZXNldCI6ImFhY18xNjBrIiwiZHVyYXRpb24iOjE5ODg4OSwic25pcHBlZCI6ZmFsc2UsImZvcm1hdCI6eyJwcm90b2NvbCI6ImN0ci1lbmNyeXB0ZWQtaGxzIiwibWltZV90eXBlIjoiYXVkaW8vbXA0OyBjb2RlY3M9XCJtcDRhLjQwLjJcIiJ9LCJxdWFsaXR5Ijoic3EiLCJpc19sZWdhY3lfdHJhbnNjb2RpbmciOmZhbHNlfSx7InVybCI6Imh0dHBzOi8vYXBpLXYyLnNvdW5kY2xvdWQuY29tL21lZGlhL3NvdW5kY2xvdWQ6dHJhY2tzOjI3NTI2NDg3Mi8zOWRjZWM1MC1kMDQ2LTRjNGUtOWU4Yy1mM2M5MmQ1MDc4MDcvc3RyZWFtL2NiYy1lbmNyeXB0ZWQtaGxzIiwicHJlc2V0IjoiYWFjXzk2ayIsImR1cmF0aW9uIjoxOTg4ODksInNuaXBwZWQiOmZhbHNlLCJmb3JtYXQiOnsicHJvdG9jb2wiOiJjYmMtZW5jcnlwdGVkLWhscyIsIm1pbWVfdHlwZSI6ImF1ZGlvL21wNDsgY29kZWNzPVwibXA0YS40MC4yXCIifSwicXVhbGl0eSI6ImxxIiwiaXNfbGVnYWN5X3RyYW5zY29kaW5nIjpmYWxzZX0seyJ1cmwiOiJodHRwczovL2FwaS12Mi5zb3VuZGNsb3VkLmNvbS9tZWRpYS9zb3VuZGNsb3VkOnRyYWNrczoyNzUyNjQ4NzIvMzlkY2VjNTAtZDA0Ni00YzRlLTllOGMtZjNjOTJkNTA3ODA3L3N0cmVhbS9jdHItZW5jcnlwdGVkLWhscyIsInByZXNldCI6ImFhY185NmsiLCJkdXJhdGlvbiI6MTk4ODg5LCJzbmlwcGVkIjpmYWxzZSwiZm9ybWF0Ijp7InByb3RvY29sIjoiY3RyLWVuY3J5cHRlZC1obHMiLCJtaW1lX3R5cGUiOiJhdWRpby9tcDQ7IGNvZGVjcz1cIm1wNGEuNDAuMlwiIn0sInF1YWxpdHkiOiJscSIsImlzX2xlZ2FjeV90cmFuc2NvZGluZyI6ZmFsc2V9LHsidXJsIjoiaHR0cHM6Ly9hcGktdjIuc291bmRjbG91ZC5jb20vbWVkaWEvc291bmRjbG91ZDp0cmFja3M6Mjc1MjY0ODcyLzAxMDM4YmZjLTFhZGMtNGRmZC1iZjI2LTdiOTc4YmVmZTQ2OC9zdHJlYW0vY2JjLWVuY3J5cHRlZC1obHMiLCJwcmVzZXQiOiJhYnJfc3EiLCJkdXJhdGlvbiI6MTk4ODg5LCJzbmlwcGVkIjpmYWxzZSwiZm9ybWF0Ijp7InByb3RvY29sIjoiY2JjLWVuY3J5cHRlZC1obHMiLCJtaW1lX3R5cGUiOiJhdWRpby9tcGVndXJsIn0sInF1YWxpdHkiOiJzcSIsImlzX2xlZ2FjeV90cmFuc2NvZGluZyI6ZmFsc2V9LHsidXJsIjoiaHR0cHM6Ly9hcGktdjIuc291bmRjbG91ZC5jb20vbWVkaWEvc291bmRjbG91ZDp0cmFja3M6Mjc1MjY0ODcyLzAxMDM4YmZjLTFhZGMtNGRmZC1iZjI2LTdiOTc4YmVmZTQ2OC9zdHJlYW0vY3RyLWVuY3J5cHRlZC1obHMiLCJwcmVzZXQiOiJhYnJfc3EiLCJkdXJhdGlvbiI6MTk4ODg5LCJzbmlwcGVkIjpmYWxzZSwiZm9ybWF0Ijp7InByb3RvY29sIjoiY3RyLWVuY3J5cHRlZC1obHMiLCJtaW1lX3R5cGUiOiJhdWRpby9tcGVndXJsIn0sInF1YWxpdHkiOiJzcSIsImlzX2xlZ2FjeV90cmFuc2NvZGluZyI6ZmFsc2V9XX0sInN0YXRpb25fdXJuIjoic291bmRjbG91ZDpzeXN0ZW0tcGxheWxpc3RzOnRyYWNrLXN0YXRpb25zOjI3NTI2NDg3MiIsInN0YXRpb25fcGVybWFsaW5rIjoidHJhY2stc3RhdGlvbnM6Mjc1MjY0ODcyIiwidHJhY2tfYXV0aG9yaXphdGlvbiI6ImV5SjBlWEFpT2lKS1YxUWlMQ0poYkdjaU9pSklVekkxTmlKOS5leUpuWlc4aU9pSkhRaUlzSW5OMVlpSTZJaUlzSW5KcFpDSTZJbUprTmpBeU1tSmtMVEJsTnpRdE5HTmtaaTA0T1RkbUxXWmhOVEZsWmpRNVl6TXpNaUlzSW1saGRDSTZNVGM1T0RnMU5qWTRPSDAuN09halBzTm54QUFnWUZSY0lUU3B3NVlfWU5Jdm5SNlk3S2NmaFpkaDJYUSIsIm1vbmV0aXphdGlvbl9tb2RlbCI6IkFEX1NVUFBPUlRFRCIsInBvbGljeSI6Ik1PTkVUSVpFIiwidXNlciI6eyJhdmF0YXJfdXJsIjoiaHR0cHM6Ly9pMS5zbmRjZG4uY29tL2F2YXRhcnMtMDAwMTk0NjY1MjQ3LTB1OWhlMy1sYXJnZS5qcGciLCJmaXJzdF9uYW1lIjoiV0lsZCBOb3RoaW5nIiwiZm9sbG93ZXJzX2NvdW50IjoxODU0NSwiZnVsbF9uYW1lIjoiV0lsZCBOb3RoaW5nIiwiaWQiOjM4MjA1NDUsImtpbmQiOiJ1c2VyIiwibGFzdF9tb2RpZmllZCI6IjIwMjAtMTEtMTlUMTY6MTI6NDFaIiwibGFzdF9uYW1lIjoiIiwicGVybWFsaW5rIjoid2lsZG5vdGhpbmciLCJwZXJtYWxpbmtfdXJsIjoiaHR0cHM6Ly9zb3VuZGNsb3VkLmNvbS93aWxkbm90aGluZyIsInVyaSI6Imh0dHBzOi8vYXBpLnNvdW5kY2xvdWQuY29tL3VzZXJzL3NvdW5kY2xvdWQlM0F1c2VycyUzQTM4MjA1NDUiLCJ1cm4iOiJzb3VuZGNsb3VkOnVzZXJzOjM4MjA1NDUiLCJ1c2VybmFtZSI6IldpbGRfTm90aGluZyIsInZlcmlmaWVkIjp0cnVlLCJjaXR5IjoiTmV3IFlvcmsiLCJjb3VudHJ5X2NvZGUiOiJVUyIsImJhZGdlcyI6eyJwcm8iOmZhbHNlLCJjcmVhdG9yX21pZF90aWVyIjpmYWxzZSwicHJvX3VubGltaXRlZCI6ZmFsc2UsInZlcmlmaWVkIjp0cnVlfSwic3RhdGlvbl91cm4iOiJzb3VuZGNsb3VkOnN5c3RlbS1wbGF5bGlzdHM6YXJ0aXN0LXN0YXRpb25zOjM4MjA1NDUiLCJzdGF0aW9uX3Blcm1hbGluayI6ImFydGlzdC1zdGF0aW9uczozODIwNTQ1In19
+  recorded_at: Sat, 02 Jan 2027 02:24:49 GMT
+- request:
+    method: get
+    uri: https://api-v2.soundcloud.com/media/soundcloud:tracks:275264872/ec652635-a8e8-4fbe-9936-7c2124edb3f8/stream/ctr-encrypted-hls?client_id=<SOUNDCLOUD_TEST_CLIENT_ID>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0
+        Safari/537.36
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Content-Type:
+      - application/json; charset=utf-8
+      Content-Length:
+      - '1408'
+      Connection:
+      - keep-alive
+      X-Robots-Tag:
+      - noindex
+      Cache-Control:
+      - private, max-age=0
+      Referrer-Policy:
+      - no-referrer
+      X-Frame-Options:
+      - DENY
+      X-Content-Type-Options:
+      - nosniff
+      Strict-Transport-Security:
+      - max-age=63072000
+      Server:
+      - am/2
+      Date:
+      - Sat, 02 Jan 2027 02:24:49 GMT
+      Vary:
+      - Origin
+      X-Cache:
+      - Miss from cloudfront
+      Via:
+      - 1.1 6998afa1e9fd454998d6924fb8265f56.cloudfront.net (CloudFront)
+      X-Amz-Cf-Pop:
+      - JFK50-P12
+      X-Amz-Cf-Id:
+      - oj3BEhb0qQh5uTW0Q9fBKwV9Avqes9WLDBvjDsTb1qgMekTWv93q6g==
+    body:
+      encoding: ASCII-8BIT
+      string: '{"url":"https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/playlist.m3u8?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvcGxheWxpc3QubTN1OD9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NTcwMDh9fX1dfQ__&Signature=cFCpLtAsOihF~Eyq3XINdc0NADpCxbL4zauV4DJUeP881PGXMjLz57Q7D7iB0DEIXZGVH8-ZGc37PqC6~My7Ft4GK~E300NFP3VoFYNX33aXAqR9uaMtrJwmmXj-WG-ZNlBM-XjLgMDW~e7rd3FQAIhKPFNLtWr92pUb2RYtSzj1iad~CZqmgOBbqTOXaW6E4y1aVGYKw--7qS50G7uAa-i79x9cTXuk-5Pb7BuxQp6n-mgY53gRJcbYT7HpOF7hZdQAZ8A19q6aAGfpkVrKkifZyVAhCt9vRcR4DQRSXTQefMPc~1IodYlG0rEjTMlpYB9zLLKP9ZaPXzJ9oEA9~g__&Key-Pair-Id=K34606QXLEIRF3","licenseAuthToken":"eyJhbGciOiJkaXIiLCJjdHkiOiJKV1QiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIn0..sYHCgztgP0KofvWQ.IjNzHavcadrk_UNI-upRSq88wqOS1JMxA187kDJpem-SomWUaChBGBHBDk2vmnHtfIwWKJqloyCWHacd3kolKXEP9kPCSlza4GCCCq_upRP0EXw8_zjXvKYfcUjhRs9Dt447a806gP85xOA8FphAZ4ZrWmoBaTf16UdtMUBrqcDgIYz4MZIRZdtmus33zlJpRafUaL5uKTbr7HWXV6eJP_dtNHQaXvsDyCZLpLPxW1kXPnDrfBnx9RH5x9fg0ceyKjMxMGtj3ljBNZ9ZN8S2jixlZ7rGVV-pP84TrDJLi6w1A-QcJVzN2BlyWZdQ7BGdwSq9rKGknUHFHhISQj3RpS-2xOhrWxB5OrcF8SUiNCVio691DX5iLbd1No1gKlSN2hDpiMKZz1a376TkVvALEwAzY08.5_snIgj-KMbb3WoJ6QEZRA"}'
+  recorded_at: Sat, 02 Jan 2027 02:24:49 GMT
+- request:
+    method: get
+    uri: https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/playlist.m3u8?Key-Pair-Id=K34606QXLEIRF3&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvcGxheWxpc3QubTN1OD9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NTcwMDh9fX1dfQ__&Signature=cFCpLtAsOihF~Eyq3XINdc0NADpCxbL4zauV4DJUeP881PGXMjLz57Q7D7iB0DEIXZGVH8-ZGc37PqC6~My7Ft4GK~E300NFP3VoFYNX33aXAqR9uaMtrJwmmXj-WG-ZNlBM-XjLgMDW~e7rd3FQAIhKPFNLtWr92pUb2RYtSzj1iad~CZqmgOBbqTOXaW6E4y1aVGYKw--7qS50G7uAa-i79x9cTXuk-5Pb7BuxQp6n-mgY53gRJcbYT7HpOF7hZdQAZ8A19q6aAGfpkVrKkifZyVAhCt9vRcR4DQRSXTQefMPc~1IodYlG0rEjTMlpYB9zLLKP9ZaPXzJ9oEA9~g__&expires=1798864088
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0
+        Safari/537.36
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Content-Type:
+      - application/vnd.apple.mpegurl
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Date:
+      - Sat, 02 Jan 2027 02:24:50 GMT
+      Vary:
+      - Accept-Encoding
+      - Origin
+      - Origin
+      X-Cache:
+      - Miss from cloudfront
+      Via:
+      - 1.1 04432394ad33b87523decd3a5eee9dc6.cloudfront.net (CloudFront)
+      X-Amz-Cf-Pop:
+      - JFK50-P13
+      X-Amz-Cf-Id:
+      - OIshWUD746FQ_XKz2n6yrbCKtWkpLASZ4a9R1zhaFAtrmiGWAPcZmA==
+    body:
+      encoding: ASCII-8BIT
+      string: |-
+        #EXTM3U
+        #EXT-X-VERSION:7
+        #EXT-X-KEY:METHOD=SAMPLE-AES,URI="data:text/plain;base64,AAAAa3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAAEsSEE1ggEy321EerSMUAsVhwKEaC2J1eWRybWtleW9zIiRlYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjhI49yVmwY=",IV=0x4d60804cb7db511ead231402c561c0a1,KEYID=0x4d60804cb7db511ead231402c561c0a1,KEYFORMAT="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed",KEYFORMATVERSIONS="1"
+        #EXT-X-KEY:METHOD=SAMPLE-AES-CTR,URI="data:text/plain;charset=UTF-16;base64,AAQAAAEAAQD2AzwAVwBSAE0ASABFAEEARABFAFIAIAB4AG0AbABuAHMAPQAiAGgAdAB0AHAAOgAvAC8AcwBjAGgAZQBtAGEAcwAuAG0AaQBjAHIAbwBzAG8AZgB0AC4AYwBvAG0ALwBEAFIATQAvADIAMAAwADcALwAwADMALwBQAGwAYQB5AFIAZQBhAGQAeQBIAGUAYQBkAGUAcgAiACAAdgBlAHIAcwBpAG8AbgA9ACIANAAuADAALgAwAC4AMAAiAD4APABEAEEAVABBAD4APABQAFIATwBUAEUAQwBUAEkATgBGAE8APgA8AEsARQBZAEwARQBOAD4AMQA2ADwALwBLAEUAWQBMAEUATgA+ADwAQQBMAEcASQBEAD4AQQBFAFMAQwBUAFIAPAAvAEEATABHAEkARAA+ADwALwBQAFIATwBUAEUAQwBUAEkATgBGAE8APgA8AEsASQBEAD4AVABJAEIAZwBUAGQAdQAzAEgAbABHAHQASQB4AFEAQwB4AFcASABBAG8AUQA9AD0APAAvAEsASQBEAD4APABMAEEAXwBVAFIATAA+AGgAdAB0AHAAcwA6AC8ALwBsAGkAYwBlAG4AcwBlAC4AbQBlAGQAaQBhAC0AcwB0AHIAZQBhAG0AaQBuAGcALgBzAG8AdQBuAGQAYwBsAG8AdQBkAC4AYwBsAG8AdQBkAC8AcABsAGEAeQBiAGEAYwBrAC8AcABsAGEAeQByAGUAYQBkAHkAPAAvAEwAQQBfAFUAUgBMAD4APABEAFMAXwBJAEQAPgBWAGwAUgA3AEkAZABzAEkASgBFAHUAUgBkADAANgBMAGEAcQBzADIAagB3AD0APQA8AC8ARABTAF8ASQBEAD4APABDAFUAUwBUAE8ATQBBAFQAVABSAEkAQgBVAFQARQBTACAAeABtAGwAbgBzAD0AIgAiAD4APABDAEkARAA+AFoAVwBNADIATgBUAEkAMgBNAHoAVQB0AFkAVABoAGwATwBDADAAMABaAG0ASgBsAEwAVABrADUATQB6AFkAdABOADIATQB5AE0AVABJADAAWgBXAFIAaQBNADIAWQA0ADwALwBDAEkARAA+ADwARABSAE0AVABZAFAARQA+AHMAbQBvAG8AdABoADwALwBEAFIATQBUAFkAUABFAD4APAAvAEMAVQBTAFQATwBNAEEAVABUAFIASQBCAFUAVABFAFMAPgA8AEMASABFAEMASwBTAFUATQA+AHAAbAAzAFcAcgBsAEYAUABBAGMAMAA9ADwALwBDAEgARQBDAEsAUwBVAE0APgA8AC8ARABBAFQAQQA+ADwALwBXAFIATQBIAEUAQQBEAEUAUgA+AA==",KEYID=0x4d60804cb7db511ead231402c561c0a1,KEYFORMAT="com.microsoft.playready",KEYFORMATVERSIONS="1"
+        #EXT-X-MAP:URI="https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/init.mp4?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3"
+        #EXT-X-PLAYLIST-TYPE:VOD
+        #EXT-X-MEDIA-SEQUENCE:0
+        #EXT-X-TARGETDURATION:11
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data000.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data001.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:9.985,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data002.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data003.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data004.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:9.985,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data005.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data006.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data007.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:9.985,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data008.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data009.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data010.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:9.985,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data011.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data012.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data013.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:9.985,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data014.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data015.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data016.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:9.985,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data017.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:10.008,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data018.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXTINF:8.880,
+        https://playback.media-streaming.soundcloud.cloud/cenc/bVkwSh0rd0uM/aac_160k/ec652635-a8e8-4fbe-9936-7c2124edb3f8/data019.m4s?expires=1798864088&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9jZW5jL2JWa3dTaDByZDB1TS9hYWNfMTYway9lYzY1MjYzNS1hOGU4LTRmYmUtOTkzNi03YzIxMjRlZGIzZjgvKj9leHBpcmVzPTE3OTg4NjQwODgiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NjQwODh9fX1dfQ__&Signature=XNbYtf90d69TqFQhqQgYJWc4JtsRk~jA4HO3gN2HBdri6edcUkppNkA~gReg3bot5Jb9gwVtm~O62mE1XcGOLZGreggQLGOIc93BLca8telLMW0rR4R059lnyYuu4-PLvM0-erzwxmwXqVdtCAOybOpnJEIWwTvChew94w8P9VM6N8qhPHR1T5e-8k4BNH969vK4c3QDueh2sXjZoJIQmaxKN8ifGvssoyQqjINWjR0G1ZklOxY~oeevJND5NmZYZDGE~aSeda36rp87qACN~8y1mTUT54iUJdk8kpc9LXuJzLFWELh-ex-TGi4F11Nr2H3oBIHKSc~F4WQQGHojdg__&Key-Pair-Id=K34606QXLEIRF3
+        #EXT-X-ENDLIST
+  recorded_at: Sat, 02 Jan 2027 02:24:50 GMT
+recorded_with: VCR 6.4.1

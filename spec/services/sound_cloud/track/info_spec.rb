@@ -17,6 +17,22 @@ RSpec.describe SoundCloud::Track::Info do
 
       it { expect(output).to match_hash(soundcloud_track_info_data) }
     end
+
+    context 'when track_id present and audio is encrypted' do
+      let(:output) do
+        VCR.use_cassette(
+          'services/soundcloud/track/info/success_audio_encrypted'
+        ) do
+          subject.call(
+            track_id: '275264872',
+            with_audio: true,
+            profile_id: '1'
+          )
+        end
+      end
+
+      it { expect(output).to match_hash(soundcloud_track_info_audio_encrypted_data) }
+    end
   end
 
   describe 'no processing' do

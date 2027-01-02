@@ -177,6 +177,8 @@ GEM
     loofah (2.25.3)
       crass (~> 1.0.2)
       nokogiri (>= 1.19.5)
+    m3u8 (1.9.0)
+      bigdecimal
     mail (2.9.1)
       logger
       mini_mime (>= 0.1.1)
@@ -427,6 +429,7 @@ DEPENDENCIES
   faraday-follow_redirects
   image_processing
   listen
+  m3u8
   mini_magick
   nokogiri
   pg

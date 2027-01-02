@@ -60,14 +60,24 @@ module SoundCloud
       end
 
       def audio_link_available?
+        raw_audio_links.any? do |raw_audio_link_data|
+          audio_formats.any? do |audio_format|
+            raw_audio_link_data['preset'].starts_with?(
+              audio_format
+            )
+          end
+        end
+      end
+
+      def raw_audio_links
         raw_track_data.dig(
           'media',
           'transcodings'
-        ).any? do |data|
-          data['preset'].include?(
-            'mp3_0_'
-          )
-        end
+        )
+      end
+
+      def audio_formats
+        SoundCloud::Utils::Track::Audio::Link::FORMATS
       end
 
       def description
@@ -88,6 +98,7 @@ module SoundCloud
         return if @args[:with_audio].blank?
 
         SoundCloud::Utils::Track::Audio::Link.call(
+          track_id: @args[:track_id],
           raw_track_data:
         )
       end

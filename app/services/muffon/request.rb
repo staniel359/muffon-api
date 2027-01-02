@@ -32,6 +32,8 @@ module Muffon
         response
       when 'html'
         html_response_data
+      when 'plain'
+        response.body
       else
         response_data
       end
